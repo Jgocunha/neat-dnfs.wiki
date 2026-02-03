@@ -43,7 +43,7 @@ The evolved solution closely mirrors classical Dynamic Field Theory accounts of 
 
 ## Experiment-level statistics across runs
 
-Analysed **104 runs**; **104 reached the fitness threshold**
+Analysed **100 runs**; **100 reached the fitness threshold**
 (**100.0% success**, threshold = **0.950**)
 
 ### Generations to threshold (successful runs)
