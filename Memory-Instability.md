@@ -30,7 +30,7 @@ The highest-fitness solutions again converge to a **minimal topology**, identica
   * Input field: Mexican-hat lateral interactions (transient peak)
   * Output field: Gaussian kernel enabling self-sustained activation
 
-<img width="1537" height="452" alt="phenotype-memory-wbg" src="https://github.com/user-attachments/assets/5c4a388a-1cba-4999-b934-733ce08bb16e" />
+<img alt="phenotype-memory-wbg" src="https://github.com/user-attachments/assets/5c4a388a-1cba-4999-b934-733ce08bb16e" />
 
 The figure above shows:
 
