@@ -73,12 +73,6 @@ Analysed **120 runs**; **120 reached the fitness threshold**
 
 ---
 
-Below is the **Selection Instability – Best-run evolutionary dynamics** section, aligned **one-to-one in structure, wording, and analytical depth** with Detection and Memory.
-
-You can paste this directly into the **Selection Instability** page, immediately after the experiment-level statistics.
-
----
-
 ## Best-run evolutionary dynamics
 
 This section reports detailed statistics from the **evolutionary run that produced the highest-fitness solution** for the Selection Instability task.
