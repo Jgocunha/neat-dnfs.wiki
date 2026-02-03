@@ -16,6 +16,9 @@ This task tests the emergence of **selection and decision-making** as a dynamica
 
 ---
 
+https://github.com/user-attachments/assets/1eae6e17-2a79-422d-945c-fc654aaa6954
+
+
 ## Highest-fitness minimal phenotype
 
 The highest-fitness solutions typically converge to a **near-minimal topology**, though with greater variability than detection or memory:
