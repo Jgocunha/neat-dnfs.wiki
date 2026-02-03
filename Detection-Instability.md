@@ -1,7 +1,7 @@
 # Detection Instability
 
 
-<img width="1537" height="452" alt="phenotype-detection-wbg" src="https://github.com/user-attachments/assets/76c1b582-8b5c-4981-9b50-5ee51f1089c3" />
+<img height="452" alt="phenotype-detection-wbg" src="https://github.com/user-attachments/assets/76c1b582-8b5c-4981-9b50-5ee51f1089c3" />
 
 ---
 
