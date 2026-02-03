@@ -1,9 +1,7 @@
 # Detection Instability
 
-<p align="center">
-  <img [src="assets/phenotype-detection-wbg@320x.png"](https://github.com/user-attachments/assets/c88d731c-1737-4d7c-ac39-804ead7bba42) alt="Detection instability minimal phenotype" width="720"/>
-</p>
 
+<img width="1537" height="452" alt="phenotype-detection-wbg" src="https://github.com/user-attachments/assets/76c1b582-8b5c-4981-9b50-5ee51f1089c3" />
 
 ---
 
