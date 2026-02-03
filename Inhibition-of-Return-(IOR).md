@@ -46,7 +46,7 @@ This architecture mirrors classical Dynamic Field Theory accounts of IOR.
 
 ## Experiment-level statistics across runs
 
-Analysed **122 runs**; **122 reached the fitness threshold**
+Analysed **100 runs**; **100 reached the fitness threshold**
 (**100.0% success**, threshold = **0.950**)
 
 
