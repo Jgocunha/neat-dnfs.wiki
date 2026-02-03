@@ -44,29 +44,21 @@ The output field selects a single stimulus location while suppressing competitor
 Analysed **120 runs**; **120 reached the fitness threshold**
 (**100.0% success**, threshold = **0.950**)
 
----
-
 ### Generations to threshold (successful runs)
 
 * **Mean:** 13.00
 * **Median:** 9.00
 * **Std:** 12.26
 
----
-
 ### Convergence speed
 
 * **Mean convergence rate (fitness gain/gen):** 0.0347
 * **Mean fitness improvement/gen:** 0.0357
 
----
-
 ### Architecture (successful solutions)
 
 * **Hidden fields (mean ± std):** 0.27 ± 0.56
 * **Enabled connections (mean ± std):** 1.45 ± 1.07
-
----
 
 ### Notable runs
 
@@ -78,6 +70,115 @@ Analysed **120 runs**; **120 reached the fitness threshold**
 | Slowest to threshold     | 2026-01-24 20h15m51s | 73.0     |
 | Most hidden fields       | 2026-01-24 19h08m33s | 2.0      |
 | Most enabled connections | 2026-01-24 19h54m56s | 7.0      |
+
+---
+
+Below is the **Selection Instability – Best-run evolutionary dynamics** section, aligned **one-to-one in structure, wording, and analytical depth** with Detection and Memory.
+
+You can paste this directly into the **Selection Instability** page, immediately after the experiment-level statistics.
+
+---
+
+## Best-run evolutionary dynamics
+
+This section reports detailed statistics from the **evolutionary run that produced the highest-fitness solution** for the Selection Instability task.
+
+### Fitness statistics
+
+**Final generation:** g = 11
+
+* **Best fitness:** 0.9803
+* **Target fitness:** 0.950
+* **Average fitness:** 0.7336
+
+**Overall run statistics**
+
+* **Max best fitness:** 0.9803 (reached at generation 11)
+* **Mean best fitness over run (AUC):** 0.7756
+* **Mean average fitness over run (AUC):** 0.7020
+* **Longest stagnation period:** 2 generations
+* **Target fitness first reached:** generation 11 (best fitness ≈ 0.9803)
+
+### Species statistics
+
+**Final generation (g = 11)**
+
+* **Species:** 118
+* **Active species:** 93
+
+**Across run**
+
+* **Total distinct species created:** 63
+* **Species extinct by final generation:** 2
+* **Average species per generation:** 26.25
+* **Average active species per generation:** 23.67
+* **Max active species in a generation:** 93 (at g = 11)
+
+**Species lifetime & size**
+
+* **Average species lifespan:** 3.13 generations
+* **Longest-lived species:** 0 (lifespan 11)
+* **Average max members per species:** 42.65
+* **Average offspring per species:** 158.73
+
+### Topology statistics
+
+**Final generation (g = 11)**
+
+* **Avg genome size:** 7.22
+* **Avg field genes:** 3.36
+* **Avg connection genes:** 3.86
+
+**Growth over run**
+
+* **Genome size change:** +5.22 (≈ +0.475 / gen)
+* **Field genes change:** +1.36 (≈ +0.124 / gen)
+* **Connection genes change:** +3.86 (≈ +0.351 / gen)
+
+**Ratios**
+
+* **Avg connections per field (final gen):** 1.15
+
+### Population-level kernel usage
+
+* **Field kernels:**
+
+  * Gaussian: 22 497 (89.4%)
+  * Mexican-hat: 2 674 (10.6%)
+
+* **Interaction kernels:**
+
+  * Gaussian: 11 241 (97.9%)
+  * Mexican-hat: 240 (2.1%)
+
+
+## Genome of the highest-performing solution
+
+**Generation:** 11
+**Fitness:** 0.9803
+
+
+### Field genes
+
+| Field | Role   | Kernel type | Field parameters     | Kernel parameters                                                        |
+| ----- | ------ | ----------- | -------------------- | ------------------------------------------------------------------------ |
+| nf 1  | Input  | Mexican-hat | h = -4.20, τ = 55.66 | A_exc = 17.34, σ_exc = 5.00, A_inh = 28.55, σ_inh = 5.88, A_glob = -0.08 |
+| nf 2  | Output | Gaussian    | h = -3.42, τ = 31.69 | A = 3.00, σ = 1.55, A_glob = -0.13                                       |
+
+
+### Interaction genes
+
+| Interaction gene | From → To   | Kernel parameters                 |
+| ---------------- | ----------- | --------------------------------- |
+| gk cg 1-2-1      | nf 1 → nf 2 | A = 3.00, σ = 2.09, A_glob = 0.00 |
+
+---
+
+### Interpretation
+
+* Winner-take-all behavior emerges from **strong inhibitory Mexican-hat dynamics** in the input field
+
+Despite the population exploring highly complex genomes, the **best solution collapses back to a compact, interpretable architecture**, reinforcing neat-dnfs’ bias toward minimal sufficiency.
 
 ---
 
