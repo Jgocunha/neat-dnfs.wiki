@@ -1,6 +1,6 @@
 # neat-dnfs wiki
 
-<img width="1351" height="1371" alt="logo" src="https://github.com/user-attachments/assets/56160f1e-4aac-4b70-bd4b-e440718c6d03" />
+<img src="https://github.com/user-attachments/assets/56160f1e-4aac-4b70-bd4b-e440718c6d03" alt="logo" width="800" height="800">
 
 
 <p align="center">
@@ -14,6 +14,7 @@
 
 **neat-dnfs** is a neuroevolutionary framework that extends **NEAT** to evolve **Dynamic Neural Field (DNF)** architectures—optimizing both **intrinsic field dynamics** (e.g., kernel parameters, time constants) and **inter-field topology** (fields + couplings). 
 
+[![Watch the video](https://img.youtube.com/vi/2QaL6OVnpkY/maxresdefault.jpg)](https://youtu.be/2QaL6OVnpkY)
 ---
 
 ## Task suite overview
