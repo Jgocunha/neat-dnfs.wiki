@@ -166,7 +166,8 @@ This section reports detailed statistics from the **evolutionary run that produc
 | ---------------- | ----------- | ---------------------------------- |
 | gk cg 1-2-0      | nf 1 → nf 2 | A = 28.66, σ = 6.15, A_glob = 0.00 |
 
-![memory](https://github.com/user-attachments/assets/3e15616b-dd6a-4b7d-abef-8ad353808c82)
+
+https://github.com/user-attachments/assets/e0b4246a-0bbb-4864-84b6-a356d8e0c8a9
 
 ### Interpretation
 
