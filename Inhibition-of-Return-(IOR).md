@@ -173,6 +173,7 @@ This section reports detailed statistics from the **evolutionary run that produc
 | gk cg 1-3-114    | nf 1 → nf 3 | A = 8.00, σ = 2.00, A_glob = 0.00   |
 | gk cg 3-2-115    | nf 3 → nf 2 | A = -3.00, σ = 1.17, A_glob = -0.05 |
 
+https://github.com/user-attachments/assets/80cec554-8e9d-4780-85c6-1d1a8147f0b1
 
 ### Interpretation
 
