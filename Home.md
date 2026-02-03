@@ -1,9 +1,5 @@
 # neat-dnfs wiki
 
-<img src="https://github.com/user-attachments/assets/56160f1e-4aac-4b70-bd4b-e440718c6d03" alt="logo" width="800" height="800">
-
----
-
 ## What is neat-dnfs?
 
 **neat-dnfs** is a neuroevolutionary framework that extends **NEAT** to evolve **Dynamic Neural Field (DNF)** architectures—optimizing both **intrinsic field dynamics** (e.g., kernel parameters, time constants) and **inter-field topology** (fields + couplings). 
