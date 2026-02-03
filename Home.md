@@ -45,29 +45,3 @@ Simple boolean tasks included for comparison/coverage:
 
 * **AND**
 * **XOR**
-
----
-
-## Where to start
-
-### Task pages
-
-Browse tasks here (each page includes best phenotype + stats):
-
-* Detection Instability
-* Memory Instability
-* Selection Instability
-* DMTS
-* IOR
-* AND
-* XOR
-
-### Statistics
-
-Each task page contains experiment-level summaries, for example:
-
-* success rate and fitness threshold attainment
-* generations-to-threshold distribution (mean/median/std)
-* convergence speed (fitness gain/gen)
-* architecture statistics (hidden fields, enabled connections)
-* notable runs (highest fitness, fastest convergence, etc.)
