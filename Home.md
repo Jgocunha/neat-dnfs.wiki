@@ -2,12 +2,6 @@
 
 <img src="https://github.com/user-attachments/assets/56160f1e-4aac-4b70-bd4b-e440718c6d03" alt="logo" width="800" height="800">
 
-
-<p align="center">
-  <b>Welcome to the neat-dnfs wiki.</b><br/>
-  This site documents the benchmark tasks, evolved minimal phenotypes, and statistical results across runs.
-</p>
-
 ---
 
 ## What is neat-dnfs?
