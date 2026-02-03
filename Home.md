@@ -1,8 +1,7 @@
 # neat-dnfs wiki
 
-<p align="center">
-  <img src="./neat-dnfs/resources/images/logo.png" alt="neat-dnfs logo" width="220"/>
-</p>
+<img width="1351" height="1371" alt="logo" src="https://github.com/user-attachments/assets/56160f1e-4aac-4b70-bd4b-e440718c6d03" />
+
 
 <p align="center">
   <b>Welcome to the neat-dnfs wiki.</b><br/>
