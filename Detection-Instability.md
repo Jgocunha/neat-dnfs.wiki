@@ -1,10 +1,5 @@
 # Detection Instability
 
-
-<img alt="phenotype-detection-wbg" src="https://github.com/user-attachments/assets/76c1b582-8b5c-4981-9b50-5ee51f1089c3" />
-
----
-
 ## Task description
 
 The **Detection Instability** task evaluates whether an evolved Dynamic Neural Field (DNF) architecture can reliably **detect a transient external stimulus** and propagate this detection to an output field.
@@ -28,6 +23,9 @@ The highest-fitness solutions consistently converge to a **minimal topology**:
 * **Hidden fields:** 0
 * **Connections:** 1 excitatory feedforward coupling
 * **Dynamics:** Gaussian lateral interaction kernels within each field
+
+<img alt="phenotype-detection-wbg" src="https://github.com/user-attachments/assets/76c1b582-8b5c-4981-9b50-5ee51f1089c3" />
+
 
 The figure above shows:
 
