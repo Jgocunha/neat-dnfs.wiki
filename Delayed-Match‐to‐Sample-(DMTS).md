@@ -75,12 +75,6 @@ Analysed **104 runs**; **104 reached the fitness threshold**
 
 ---
 
-Below is the **DMTS – Best-run evolutionary dynamics** section, fully consistent with the previous task pages in **structure, terminology, and interpretive depth**.
-
-You can paste this directly into the **Delayed Match-to-Sample (DMTS)** page, after the experiment-level statistics.
-
----
-
 ## Best-run evolutionary dynamics
 
 This section reports detailed statistics from the **evolutionary run that produced the highest-fitness solution** for the Delayed Match-to-Sample task.
