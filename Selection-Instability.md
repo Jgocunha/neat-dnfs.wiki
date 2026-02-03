@@ -41,7 +41,7 @@ The output field selects a single stimulus location while suppressing competitor
 
 ## Experiment-level statistics across runs
 
-Analysed **120 runs**; **120 reached the fitness threshold**
+Analysed **100 runs**; **100 reached the fitness threshold**
 (**100.0% success**, threshold = **0.950**)
 
 ### Generations to threshold (successful runs)
