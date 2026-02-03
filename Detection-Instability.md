@@ -70,18 +70,6 @@ Analysed **100 runs**; **100 reached the fitness threshold**
 
 ---
 
-Excellent addition — this is exactly the level of detail that turns the wiki into a **true experimental record**.
-
-Below is a **drop-in section** you can append to the **Detection Instability** page.
-It is written to integrate cleanly with the existing structure and clearly distinguishes:
-
-* *experiment-level statistics* (already present), from
-* *run-level statistics for the best solution* (new)
-
-You can place this **after the “Experiment-level statistics” section and before the Takeaway**, or right before the Takeaway.
-
----
-
 ## Best-run evolutionary dynamics
 
 This section reports detailed statistics from the **evolutionary run that produced the highest-fitness solution** for the Detection Instability task.
