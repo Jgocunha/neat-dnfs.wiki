@@ -27,9 +27,9 @@ All evaluated tasks achieve **100% success** across runs, demonstrating that nea
 | --------- | ---: | -----------: |
 | Detection |  100 |       100.0% |
 | Memory    |  100 |       100.0% |
-| Selection |  120 |       100.0% |
-| DMTS      |  104 |       100.0% |
-| IOR       |  122 |       100.0% |
+| Selection |  100 |       100.0% |
+| DMTS      |  100 |       100.0% |
+| IOR       |  100 |       100.0% |
 
 ---
 
