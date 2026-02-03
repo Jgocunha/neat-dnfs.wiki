@@ -28,7 +28,7 @@ DMTS consistently requires a **three-field architecture**, with explicit separat
   * Memory field: sustained representation of the sample across the delay
   * Output field: competitive selection biased toward the matching stimulus
 
-<img alt="dmts-phenotype-wbg" src="https://github.com/user-attachments/assets/ad73b0f2-4dfa-4fb7-9d75-fb202a2f8792" />
+<img alt="dmts-phenotype-wbg" src="https://github.com/user-attachments/assets/97001465-1978-4c01-9138-e2159d850eae" />
 
 
 The figure above illustrates:
