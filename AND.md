@@ -70,6 +70,10 @@ Analysed **100 runs**; **100 reached the fitness threshold**
 
 ---
 
+
+https://github.com/user-attachments/assets/4a678057-521b-4156-bcce-1ec2c3da90eb
+
+
 ## Takeaway
 
 The AND task demonstrates that neat-dnfs can:
