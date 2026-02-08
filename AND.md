@@ -24,7 +24,7 @@ The AND task converges reliably to a **minimal three-field architecture**:
   * Input fields: self-stabilized peaks representing binary values
   * Output field: self-stabilized peak gated by convergent excitation
 
-<img width="1375" height="900" alt="and-phenotype@320x" src="https://github.com/user-attachments/assets/757b3e50-2aa0-4e7f-b5bb-bce14c0ac0ad" />
+<img alt="and-phenotype@320x" src="https://github.com/user-attachments/assets/757b3e50-2aa0-4e7f-b5bb-bce14c0ac0ad" />
 
 The figure above illustrates:
 
