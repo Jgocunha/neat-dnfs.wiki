@@ -25,7 +25,8 @@ Unlike AND, XOR reliably requires **additional structure** to implement a non-li
   * A hidden field constructs an internal intermediate representation
   * The output field combines direct and indirect pathways to realize exclusive-or
 
-<img alt="phenotype-xor@320x" src="https://github.com/user-attachments/assets/ebbfa518-9cbc-4d54-b68c-1384474cc7c5" />
+<img alt="phenotype-xor@320x" src="https://github.com/user-attachments/assets/17f66c07-589d-4cf4-9e0b-6e11436b7c56" />
+
 
 The figure above highlights the core mechanism:
 
@@ -177,7 +178,9 @@ This section reports detailed statistics from the **evolutionary run that produc
 
 ---
 
-https://github.com/user-attachments/assets/a3f2f646-6516-4e02-adf3-83182d7b1a17
+
+https://github.com/user-attachments/assets/0c953459-8075-470c-ab48-1aeb5e9b5d08
+
 
 ---
 
