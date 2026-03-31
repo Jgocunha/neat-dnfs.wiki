@@ -24,8 +24,7 @@ The highest-fitness solutions consistently converge to a **minimal topology**:
 * **Connections:** 1 excitatory feedforward coupling
 * **Dynamics:** Gaussian lateral interaction kernels within each field
 
-<img alt="phenotype-detection-wbg" src="https://github.com/user-attachments/assets/76c1b582-8b5c-4981-9b50-5ee51f1089c3" />
-
+<img alt="phenotype-detection-wbg" src="https://github.com/user-attachments/assets/da6a4803-617f-4699-8f24-2b9ec8540f70" />
 
 The figure above shows:
 
