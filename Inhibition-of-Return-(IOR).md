@@ -31,8 +31,7 @@ Unlike the earlier instability tasks, IOR consistently requires **additional str
   * Memory field: sustained encoding of the initial cue
   * Output field: competitive selection biased by inhibitory input from memory
 
-<img alt="ior-phenotype-wbg" src="https://github.com/user-attachments/assets/1f78691c-21f8-455c-bdad-e225af2bf384" />
-
+<img alt="ior-phenotype-wbg" src="https://github.com/user-attachments/assets/ad0bbe02-c6d8-4586-aa05-bab29a3740f2" />
 
 The figure above illustrates:
 
@@ -173,7 +172,10 @@ This section reports detailed statistics from the **evolutionary run that produc
 | gk cg 1-3-114    | nf 1 → nf 3 | A = 8.00, σ = 2.00, A_glob = 0.00   |
 | gk cg 3-2-115    | nf 3 → nf 2 | A = -3.00, σ = 1.17, A_glob = -0.05 |
 
-https://github.com/user-attachments/assets/80cec554-8e9d-4780-85c6-1d1a8147f0b1
+
+
+https://github.com/user-attachments/assets/5a34a17e-fb9f-4296-a90a-261957fcee21
+
 
 ### Interpretation
 
