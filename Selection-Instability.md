@@ -168,7 +168,11 @@ This section reports detailed statistics from the **evolutionary run that produc
 
 ---
 
-https://github.com/user-attachments/assets/1eae6e17-2a79-422d-945c-fc654aaa6954
+
+
+https://github.com/user-attachments/assets/c69b3c08-7289-44cd-98cf-489dad4050e6
+
+
 
 ### Interpretation
 
