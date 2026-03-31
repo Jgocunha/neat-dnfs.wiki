@@ -28,7 +28,7 @@ The highest-fitness solutions typically converge to a **near-minimal topology**,
   * Input field: Mexican-hat kernel supporting stable multi-peak activation
   * Output field: Gaussian kernel enabling competitive suppression and selection
 
-<img  alt="phenotype-selection-wbg" src="https://github.com/user-attachments/assets/a0a9c87d-d2a1-49d9-96d3-ea05fd04a74e" />
+<img alt="phenotype-selection-wbg" src="https://github.com/user-attachments/assets/8c2d5e59-96aa-4c95-9a1f-1d9974fac217" />
 
 The figure above shows:
 
