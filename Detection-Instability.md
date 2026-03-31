@@ -158,7 +158,8 @@ This section reports detailed statistics from the **evolutionary run that produc
 | gk cg 1-2-0      | nf 1 → nf 2 | A = 20.49, σ = 3.70, A_glob = -0.05 |
 
 
-https://github.com/user-attachments/assets/3a9e1d81-0fe8-4070-92b2-5583bd955024
+
+https://github.com/user-attachments/assets/23432d6c-ce3d-4470-bb60-189846fd5c17
 
 
 ### Interpretation
