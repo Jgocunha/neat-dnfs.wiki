@@ -24,7 +24,7 @@ The AND task converges reliably to a **minimal three-field architecture**:
   * Input fields: self-stabilized peaks representing binary values
   * Output field: self-stabilized peak gated by convergent excitation
 
-<img alt="and-phenotype@320x" src="https://github.com/user-attachments/assets/1f076ef1-32d7-452f-b594-5f98b7f17555" />
+<img alt="and-phenotype@320x" src="https://github.com/user-attachments/assets/3dff90ca-dbbf-4d24-be66-430e51eed4f3" />
 
 The figure above illustrates:
 
@@ -183,7 +183,8 @@ The AND task shows a distinct evolutionary signature compared to the instability
 
 This highlights that neat-dnfs can express discrete logical structure while remaining fully grounded in continuous neural field dynamics.
 
-https://github.com/user-attachments/assets/4a678057-521b-4156-bcce-1ec2c3da90eb
+https://github.com/user-attachments/assets/a6557c9b-6a4a-4a4b-a94e-75a5d70d4fd4
+
 
 ---
 
