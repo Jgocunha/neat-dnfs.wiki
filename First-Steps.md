@@ -1,5 +1,3 @@
-# HOW-TO
-
 A practical guide to running experiments and changing parameters. If you only want to
 tune the framework, the two files you edit are:
 
